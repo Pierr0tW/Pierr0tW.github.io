@@ -66,6 +66,9 @@ header {
     gap: 6px;
 }
 
+.Carte .h3CarteBis{
+    margin-top: 1em;
+}
 .HeaderMain h1 {
     font-size: 2em;
     line-height: 1.15;
@@ -212,7 +215,7 @@ ul{
     border-radius: 5px;
     font-size: 1.5em;
     margin: 2em 1.75em;
-    padding: 0 4em 0 2em ;
+    padding: 0.5em 4em 1em 2em ;
     grid-template-columns: 1fr 1fr;
 }
 .Carte .h3Carte{
@@ -220,9 +223,6 @@ ul{
 }
 .Carte .h3CarteBis{
     margin: 1em 0 -1em -1em;
-}
-.Carte .h3CarteBasique{
-    margin: -1em;
 }
 
 .Carte img{
