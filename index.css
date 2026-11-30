@@ -90,8 +90,8 @@ header {
     width: 100%;
     padding: 10px 0;
     box-sizing: border-box;
-    background: linear-gradient(40deg, #a17223, #d79522, #a17223);
-    border: 2px solid #ffb63a;
+    background: linear-gradient(40deg, #d2962e, #ffb63a, #d2962e);
+    
 }
 
 .HeaderBottom a{
@@ -113,7 +113,6 @@ hr{
     margin: 0;
     box-sizing: border-box;
     border: none;
-    border-top: 2px solid #d79522;
     color: #065159;
 }
 main > hr{
@@ -210,7 +209,6 @@ ul{
 
 .Carte{
     background-color: #ffb63a;
-    border: 5px solid #d4921f;
     border-radius: 5px;
     font-size: 1.5em;
     margin: 2em 1.75em;
@@ -285,7 +283,6 @@ ul{
 
 .CarteLeft{
     background-color: #ffb63a;
-    border: 5px solid #d4921f;
     border-radius: 5px;
     font-size: 1em;
     margin: 2em 5em;
@@ -294,7 +291,6 @@ ul{
 }
 .CarteMid{
     background-color: #ffb63a;
-    border: 5px solid #d4921f;
     border-radius: 5px;
     font-size: 1em;
     margin: 2em 5em;
@@ -303,7 +299,6 @@ ul{
 }
 .CarteRight{
     background-color: #ffb63a;
-    border: 5px solid #d4921f;
     border-radius: 5px;
     font-size: 1em;
     margin: 2em 5em;
